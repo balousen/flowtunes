@@ -1,8 +1,8 @@
 {
   "%1 (%2 GB)": "%1 (%2 GB)",
-  "%1 GB VRAM": "%1 GB من VRAM",
+  "%1 GB VRAM": "ذاكرة VRAM: %1 GB",
   "%1 GB download": "تنزيل بحجم %1 GB",
-  "%1 GB memory": "%1 GB من الذاكرة",
+  "%1 GB memory": "الذاكرة: %1 GB",
   "%1 MB/s": "%1 MB/s",
   "%1 didn't start": "لم يبدأ تشغيل %1",
   "%1 needs %2 GB of VRAM to play, and %3 GB is free.": "يحتاج %1 إلى %2 GB من VRAM للتشغيل، والمتاح %3 GB.",

@@ -1,8 +1,8 @@
 {
   "%1 (%2 GB)": "%1 (%2 GB)",
-  "%1 GB VRAM": "%1 GB VRAM",
-  "%1 GB download": "%1 GB کا ڈاؤن لوڈ",
-  "%1 GB memory": "%1 GB میموری",
+  "%1 GB VRAM": "میموری VRAM: %1 GB",
+  "%1 GB download": "ڈاؤن لوڈ: %1 GB",
+  "%1 GB memory": "میموری: %1 GB",
   "%1 MB/s": "%1 MB/s",
   "%1 didn't start": "ماڈل %1 شروع نہیں ہوا",
   "%1 needs %2 GB of VRAM to play, and %3 GB is free.": "ماڈل %1 کو چلنے کے لیے %2 GB VRAM درکار ہے، اور %3 GB خالی ہے۔",

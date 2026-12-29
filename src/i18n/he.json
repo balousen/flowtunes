@@ -1,8 +1,8 @@
 {
   "%1 (%2 GB)": "%1 (%2 GB)",
-  "%1 GB VRAM": "%1 GB VRAM",
+  "%1 GB VRAM": "זיכרון VRAM: %1 GB",
   "%1 GB download": "הורדה של %1 GB",
-  "%1 GB memory": "%1 GB זיכרון",
+  "%1 GB memory": "זיכרון: %1 GB",
   "%1 MB/s": "%1 MB/s",
   "%1 didn't start": "%1 לא הופעל",
   "%1 needs %2 GB of VRAM to play, and %3 GB is free.": "המודל %1 צריך %2 GB VRAM כדי לנגן, ופנויים %3 GB.",
